@@ -2,9 +2,15 @@
 
 和色（wairo）は、日本の人が、自然や暮らしの中で出会い、名前をつけて受け継いできた色です。
 ここには、79色の名前、読み方、カラーコードをまとめています。色ごとの歴史や工芸、暮らしの話は https://wairo.jp/ で読めます。
+ページが増えるたびに、色も増えていきます。
+
+案内役は、龍と猫のキャラクター「Draねこ」です。
 
 **Wairo** (和色, *wah-ee-roh*) is the Japanese word for the traditional colors of Japan: colors that people found in nature and daily life, named, and handed down.
 This dataset lists 79 wairo with their Japanese names, readings, English meanings and hex codes. Read the stories behind them at https://wairo.jp/en/
+The list grows as new pages are added.
+
+Your guide is **Draneko** (Draねこ), a half-dragon, half-cat character from Japan.
 
 - `wairo-colors.json`
 - `wairo-colors.csv`
