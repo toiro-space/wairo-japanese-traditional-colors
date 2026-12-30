@@ -1,0 +1,713 @@
+[
+ {
+  "name": "藍色",
+  "reading": "あいいろ",
+  "romaji": "ai-iro",
+  "meaning_en": "Indigo",
+  "hex": "#234B6A",
+  "group": "青",
+  "url": "https://wairo.jp/iro/ai/"
+ },
+ {
+  "name": "甕覗き",
+  "reading": "かめのぞき",
+  "romaji": "kamenozoki",
+  "meaning_en": "Peek into the vat",
+  "hex": "#83B6C1",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "縹色",
+  "reading": "はなだいろ",
+  "romaji": "hanada-iro",
+  "meaning_en": "Hanada blue",
+  "hex": "#2C6492",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "浅葱色",
+  "reading": "あさぎいろ",
+  "romaji": "asagi-iro",
+  "meaning_en": "Pale indigo green",
+  "hex": "#00889E",
+  "group": "青",
+  "url": "https://wairo.jp/iro/asagi/"
+ },
+ {
+  "name": "薄浅葱",
+  "reading": "うすあさぎ",
+  "romaji": "usuasagi",
+  "meaning_en": "Pale asagi blue",
+  "hex": "#A5D8DC",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "紺色",
+  "reading": "こんいろ",
+  "romaji": "kon-iro",
+  "meaning_en": "Navy",
+  "hex": "#303B58",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "鉄紺",
+  "reading": "てつこん",
+  "romaji": "tetsukon",
+  "meaning_en": "Iron navy",
+  "hex": "#242536",
+  "group": "青",
+  "url": "https://wairo.jp/iro/tetsukon/"
+ },
+ {
+  "name": "瑠璃色",
+  "reading": "るりいろ",
+  "romaji": "ruri-iro",
+  "meaning_en": "Lapis blue",
+  "hex": "#1F519E",
+  "group": "青",
+  "url": "https://wairo.jp/iro/ruri/"
+ },
+ {
+  "name": "群青色",
+  "reading": "ぐんじょういろ",
+  "romaji": "gunjo-iro",
+  "meaning_en": "Azurite blue",
+  "hex": "#3F4C9D",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "紺青",
+  "reading": "こんじょう",
+  "romaji": "konjo",
+  "meaning_en": "Prussian blue",
+  "hex": "#374864",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "露草色",
+  "reading": "つゆくさいろ",
+  "romaji": "tsuyukusa-iro",
+  "meaning_en": "Dayflower blue",
+  "hex": "#027FC4",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "空色",
+  "reading": "そらいろ",
+  "romaji": "sora-iro",
+  "meaning_en": "Sky",
+  "hex": "#89C3DD",
+  "group": "青",
+  "url": "https://wairo.jp/iro/sora/"
+ },
+ {
+  "name": "杜若色",
+  "reading": "かきつばたいろ",
+  "romaji": "kakitsubata-iro",
+  "meaning_en": "Rabbit-ear iris",
+  "hex": "#465CA3",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "新橋色",
+  "reading": "しんばしいろ",
+  "romaji": "shinbashi-iro",
+  "meaning_en": "Shinbashi blue",
+  "hex": "#5AB5C2",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "水色",
+  "reading": "みずいろ",
+  "romaji": "mizu-iro",
+  "meaning_en": "Water blue",
+  "hex": "#B4DCE5",
+  "group": "青",
+  "url": null
+ },
+ {
+  "name": "常磐色",
+  "reading": "ときわいろ",
+  "romaji": "tokiwa-iro",
+  "meaning_en": "Evergreen",
+  "hex": "#1D7C50",
+  "group": "青のなかの緑",
+  "url": "https://wairo.jp/iro/tokiwa/"
+ },
+ {
+  "name": "萌黄色",
+  "reading": "もえぎいろ",
+  "romaji": "moegi-iro",
+  "meaning_en": "Sprout green",
+  "hex": "#94AB29",
+  "group": "青のなかの緑",
+  "url": "https://wairo.jp/iro/moegi/"
+ },
+ {
+  "name": "草色",
+  "reading": "くさいろ",
+  "romaji": "kusa-iro",
+  "meaning_en": "Grass",
+  "hex": "#6F8045",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "緑青色",
+  "reading": "ろくしょういろ",
+  "romaji": "rokusho-iro",
+  "meaning_en": "Malachite green",
+  "hex": "#56836A",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "白緑",
+  "reading": "びゃくろく",
+  "romaji": "byakuroku",
+  "meaning_en": "Pale malachite",
+  "hex": "#BDDEC4",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "青磁色",
+  "reading": "せいじいろ",
+  "romaji": "seiji-iro",
+  "meaning_en": "Celadon",
+  "hex": "#75AC96",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "翡翠色",
+  "reading": "ひすいいろ",
+  "romaji": "hisui-iro",
+  "meaning_en": "Jade",
+  "hex": "#38B48B",
+  "group": "青のなかの緑",
+  "url": "https://wairo.jp/iro/hisui/"
+ },
+ {
+  "name": "若葉色",
+  "reading": "わかばいろ",
+  "romaji": "wakaba-iro",
+  "meaning_en": "Young leaf",
+  "hex": "#A8C48B",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "若草色",
+  "reading": "わかくさいろ",
+  "romaji": "wakakusa-iro",
+  "meaning_en": "Young grass",
+  "hex": "#A7B717",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "若竹色",
+  "reading": "わかたけいろ",
+  "romaji": "wakatake-iro",
+  "meaning_en": "Young bamboo",
+  "hex": "#39A57E",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "松葉色",
+  "reading": "まつばいろ",
+  "romaji": "matsuba-iro",
+  "meaning_en": "Pine needle",
+  "hex": "#688158",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "苔色",
+  "reading": "こけいろ",
+  "romaji": "koke-iro",
+  "meaning_en": "Moss",
+  "hex": "#777F3F",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "鶯色",
+  "reading": "うぐいすいろ",
+  "romaji": "uguisu-iro",
+  "meaning_en": "Bush warbler",
+  "hex": "#6E7043",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "抹茶色",
+  "reading": "まっちゃいろ",
+  "romaji": "matcha-iro",
+  "meaning_en": "Matcha green",
+  "hex": "#B9BC62",
+  "group": "青のなかの緑",
+  "url": null
+ },
+ {
+  "name": "紅色",
+  "reading": "べにいろ",
+  "romaji": "beni-iro",
+  "meaning_en": "Safflower red",
+  "hex": "#BB1643",
+  "group": "赤",
+  "url": "https://wairo.jp/iro/beni/"
+ },
+ {
+  "name": "真紅",
+  "reading": "しんく",
+  "romaji": "shinku",
+  "meaning_en": "True crimson",
+  "hex": "#C21231",
+  "group": "赤",
+  "url": "https://wairo.jp/iro/shinku/"
+ },
+ {
+  "name": "茜色",
+  "reading": "あかねいろ",
+  "romaji": "akane-iro",
+  "meaning_en": "Madder red",
+  "hex": "#9F2038",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "臙脂",
+  "reading": "えんじ",
+  "romaji": "enji",
+  "meaning_en": "Cochineal red",
+  "hex": "#AB3542",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "蘇芳",
+  "reading": "すおう",
+  "romaji": "suo",
+  "meaning_en": "Sappanwood red",
+  "hex": "#95494C",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "朱色",
+  "reading": "しゅいろ",
+  "romaji": "shu-iro",
+  "meaning_en": "Vermilion",
+  "hex": "#EA504E",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "鉛丹色",
+  "reading": "えんたんいろ",
+  "romaji": "entan-iro",
+  "meaning_en": "Red lead",
+  "hex": "#CF4E40",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "弁柄色",
+  "reading": "べんがらいろ",
+  "romaji": "bengara-iro",
+  "meaning_en": "Red ocher",
+  "hex": "#883C34",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "珊瑚色",
+  "reading": "さんごいろ",
+  "romaji": "sango-iro",
+  "meaning_en": "Coral",
+  "hex": "#FF8990",
+  "group": "赤",
+  "url": "https://wairo.jp/iro/sango/"
+ },
+ {
+  "name": "桃色",
+  "reading": "ももいろ",
+  "romaji": "momo-iro",
+  "meaning_en": "Peach blossom",
+  "hex": "#DF888C",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "桜色",
+  "reading": "さくらいろ",
+  "romaji": "sakura-iro",
+  "meaning_en": "Cherry blossom",
+  "hex": "#F5DDDF",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "鴇色",
+  "reading": "ときいろ",
+  "romaji": "toki-iro",
+  "meaning_en": "Crested ibis pink",
+  "hex": "#F7A3B8",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "小豆色",
+  "reading": "あずきいろ",
+  "romaji": "azuki-iro",
+  "meaning_en": "Red bean",
+  "hex": "#935F58",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "宍色",
+  "reading": "ししいろ",
+  "romaji": "shishi-iro",
+  "meaning_en": "Shishi pink",
+  "hex": "#EFAB93",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "海老茶",
+  "reading": "えびちゃ",
+  "romaji": "ebicha",
+  "meaning_en": "Lobster brown",
+  "hex": "#773C30",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "鳶色",
+  "reading": "とびいろ",
+  "romaji": "tobi-iro",
+  "meaning_en": "Black kite brown",
+  "hex": "#7D443E",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "団十郎茶",
+  "reading": "だんじゅうろうちゃ",
+  "romaji": "danjurocha",
+  "meaning_en": "Danjuro brown",
+  "hex": "#9E5639",
+  "group": "赤",
+  "url": null
+ },
+ {
+  "name": "山吹色",
+  "reading": "やまぶきいろ",
+  "romaji": "yamabuki-iro",
+  "meaning_en": "Kerria yellow",
+  "hex": "#F7AD00",
+  "group": "黄",
+  "url": "https://wairo.jp/iro/yamabuki/"
+ },
+ {
+  "name": "檸檬色",
+  "reading": "れもんいろ",
+  "romaji": "remon-iro",
+  "meaning_en": "Lemon",
+  "hex": "#F9F94F",
+  "group": "黄",
+  "url": "https://wairo.jp/iro/lemon/"
+ },
+ {
+  "name": "菜の花色",
+  "reading": "なのはないろ",
+  "romaji": "nanohana-iro",
+  "meaning_en": "Canola blossom",
+  "hex": "#FFE23D",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "黄蘗色",
+  "reading": "きはだいろ",
+  "romaji": "kihada-iro",
+  "meaning_en": "Amur cork yellow",
+  "hex": "#D5CC56",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "刈安色",
+  "reading": "かりやすいろ",
+  "romaji": "kariyasu-iro",
+  "meaning_en": "Kariyasu grass yellow",
+  "hex": "#E7D771",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "黄土色",
+  "reading": "おうどいろ",
+  "romaji": "odo-iro",
+  "meaning_en": "Yellow ocher",
+  "hex": "#BC8B3E",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "琥珀色",
+  "reading": "こはくいろ",
+  "romaji": "kohaku-iro",
+  "meaning_en": "Amber",
+  "hex": "#B07C44",
+  "group": "黄",
+  "url": "https://wairo.jp/iro/kohaku/"
+ },
+ {
+  "name": "蜜柑色",
+  "reading": "みかんいろ",
+  "romaji": "mikan-iro",
+  "meaning_en": "Mandarin",
+  "hex": "#EA8900",
+  "group": "黄",
+  "url": "https://wairo.jp/iro/mikan/"
+ },
+ {
+  "name": "柿色",
+  "reading": "かきいろ",
+  "romaji": "kaki-iro",
+  "meaning_en": "Persimmon",
+  "hex": "#DC6134",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "代赭色",
+  "reading": "たいしゃいろ",
+  "romaji": "taisha-iro",
+  "meaning_en": "Red-brown earth",
+  "hex": "#B66439",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "梔子色",
+  "reading": "くちなしいろ",
+  "romaji": "kuchinashi-iro",
+  "meaning_en": "Gardenia yellow",
+  "hex": "#FDD876",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "玉子色",
+  "reading": "たまごいろ",
+  "romaji": "tamago-iro",
+  "meaning_en": "Egg yolk",
+  "hex": "#FCD575",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "蒸栗色",
+  "reading": "むしくりいろ",
+  "romaji": "mushikuri-iro",
+  "meaning_en": "Steamed chestnut",
+  "hex": "#EBE1A9",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "路考茶",
+  "reading": "ろこうちゃ",
+  "romaji": "rokocha",
+  "meaning_en": "Roko brown",
+  "hex": "#8A6E3E",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "芝翫茶",
+  "reading": "しかんちゃ",
+  "romaji": "shikancha",
+  "meaning_en": "Shikan brown",
+  "hex": "#AA7C50",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "朽葉色",
+  "reading": "くちばいろ",
+  "romaji": "kuchiba-iro",
+  "meaning_en": "Fallen leaf",
+  "hex": "#877764",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "煤竹色",
+  "reading": "すすたけいろ",
+  "romaji": "susutake-iro",
+  "meaning_en": "Smoked bamboo",
+  "hex": "#5F5145",
+  "group": "黄",
+  "url": null
+ },
+ {
+  "name": "白練",
+  "reading": "しろねり",
+  "romaji": "shironeri",
+  "meaning_en": "Glossed silk white",
+  "hex": "#F5F1E7",
+  "group": "白",
+  "url": "https://wairo.jp/iro/shironeri/"
+ },
+ {
+  "name": "胡粉色",
+  "reading": "ごふんいろ",
+  "romaji": "gofun-iro",
+  "meaning_en": "Shell white",
+  "hex": "#EBE8E2",
+  "group": "白",
+  "url": null
+ },
+ {
+  "name": "象牙色",
+  "reading": "ぞうげいろ",
+  "romaji": "zoge-iro",
+  "meaning_en": "Ivory",
+  "hex": "#DED5C0",
+  "group": "白",
+  "url": null
+ },
+ {
+  "name": "墨色",
+  "reading": "すみいろ",
+  "romaji": "sumi-iro",
+  "meaning_en": "Ink black",
+  "hex": "#3B3A3A",
+  "group": "黒",
+  "url": "https://wairo.jp/iro/sumi/"
+ },
+ {
+  "name": "漆黒",
+  "reading": "しっこく",
+  "romaji": "shikkoku",
+  "meaning_en": "Lacquer black",
+  "hex": "#17120F",
+  "group": "黒",
+  "url": null
+ },
+ {
+  "name": "鈍色",
+  "reading": "にびいろ",
+  "romaji": "nibi-iro",
+  "meaning_en": "Mourning gray",
+  "hex": "#727171",
+  "group": "黒",
+  "url": null
+ },
+ {
+  "name": "銀鼠",
+  "reading": "ぎんねず",
+  "romaji": "ginnezu",
+  "meaning_en": "Silver mouse gray",
+  "hex": "#A0A0A0",
+  "group": "黒",
+  "url": null
+ },
+ {
+  "name": "利休鼠",
+  "reading": "りきゅうねず",
+  "romaji": "rikyunezu",
+  "meaning_en": "Rikyu gray",
+  "hex": "#868E7C",
+  "group": "黒",
+  "url": null
+ },
+ {
+  "name": "紫",
+  "reading": "むらさき",
+  "romaji": "murasaki",
+  "meaning_en": "Gromwell purple",
+  "hex": "#A85DAC",
+  "group": "紫",
+  "url": null
+ },
+ {
+  "name": "江戸紫",
+  "reading": "えどむらさき",
+  "romaji": "edomurasaki",
+  "meaning_en": "Edo purple",
+  "hex": "#63487C",
+  "group": "紫",
+  "url": "https://wairo.jp/iro/edomurasaki/"
+ },
+ {
+  "name": "二藍",
+  "reading": "ふたあい",
+  "romaji": "futaai",
+  "meaning_en": "Double-dyed purple",
+  "hex": "#7A5C8E",
+  "group": "紫",
+  "url": null
+ },
+ {
+  "name": "小紫",
+  "reading": "こむらさき",
+  "romaji": "komurasaki",
+  "meaning_en": "Deep purple",
+  "hex": "#6A1E53",
+  "group": "紫",
+  "url": "https://wairo.jp/iro/komurasaki/"
+ },
+ {
+  "name": "藤色",
+  "reading": "ふじいろ",
+  "romaji": "fuji-iro",
+  "meaning_en": "Wisteria",
+  "hex": "#9F9BCA",
+  "group": "紫",
+  "url": "https://wairo.jp/iro/fuji/"
+ },
+ {
+  "name": "藤紫",
+  "reading": "ふじむらさき",
+  "romaji": "fujimurasaki",
+  "meaning_en": "Wisteria purple",
+  "hex": "#968BCC",
+  "group": "紫",
+  "url": null
+ },
+ {
+  "name": "菫色",
+  "reading": "すみれいろ",
+  "romaji": "sumire-iro",
+  "meaning_en": "Violet",
+  "hex": "#744E9D",
+  "group": "紫",
+  "url": null
+ },
+ {
+  "name": "茄子紺",
+  "reading": "なすこん",
+  "romaji": "nasukon",
+  "meaning_en": "Eggplant",
+  "hex": "#473649",
+  "group": "紫",
+  "url": null
+ }
+]
